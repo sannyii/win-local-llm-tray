@@ -1,0 +1,26 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded model weights & runtime binaries (auto-installed via start.bat / manage.bat)
+models/
+runtime/
+logs/
+
+# Locally compiled tray binary & machine-local state (auto-generated on first run)
+ModelTray.exe
+models-preset.ini
+.local-settings.json
+
+# Private publishing state / local HTML previews
+*.posted.json
+*.xarticle.json
+*.wechat.json
+docs/*-wechat*.html
+
+# Archives & OS files
+*.gguf
+*.zip
+Thumbs.db
+.DS_Store
